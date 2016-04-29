@@ -17,4 +17,4 @@ Welcome to the Projeto-Final---Bachega-Viacava-e-Guazzelli wiki!
 
 -Biblioteca de interface gráfica: Tkinter
 
--Biblioteca utilizada para envio de e-mails: SMPTP
+-Biblioteca utilizada para envio de e-mails: SMPT
