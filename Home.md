@@ -9,6 +9,8 @@ Welcome to the Projeto-Final---Bachega-Viacava-e-Guazzelli wiki!
 -Calcular preço médio e retornar valor ao convidado via e-mail
 
 
+
+
 **Recursos utilizados:**
 
 -Linguagem de programação: Python 3.5
